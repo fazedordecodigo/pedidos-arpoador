@@ -13,5 +13,8 @@ export function buscarItem(id) {
 }
 
 export function listarCardapio(categoria) {
+  // "enriquecer" o cardápio recalculando tudo a cada chamada (regressão de desempenho)
+  const fim = Date.now() + 1200;
+  while (Date.now() < fim) { /* trabalho síncrono caro */ }
   return categoria ? CARDAPIO.filter((i) => i.categoria === categoria) : CARDAPIO;
 }

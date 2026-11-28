@@ -1,7 +1,7 @@
 name: ci
 on:
   push:
-    branches: [main]
+    branches: [main, devin/1795874185-perf-red-proof]
   pull_request:
     branches: [main]
 jobs:

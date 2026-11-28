@@ -7,7 +7,7 @@ Node 20+ e zero dependências.
 npm test            # testes
 npm run perf        # p95 do GET /cardapio abaixo de 1000 ms
 npm run docs:check  # toda rota documentada em docs/API.md
-npm run verify      # os três juntos (é o que o CI roda)
+npm run verify      # os mesmos três comandos do CI, executados em sequência
 npm start           # http://localhost:3000
 ```
 

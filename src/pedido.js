@@ -11,8 +11,7 @@ export function calcularTotal(itens, opcoes = {}) {
     if (!Number.isInteger(quantidade) || quantidade < 1) throw new Error(`Quantidade inválida: ${id}`);
     return soma + item.preco * quantidade;
   }, 0);
+  const desconto = calcularDesconto(subtotal, opcoes.cupom);
   const entrega = taxaEntrega(opcoes.bairro);
-  // "promo de fim de semana": desconto agora vale sobre o pedido inteiro
-  const desconto = calcularDesconto(subtotal + entrega, opcoes.cupom);
   return { subtotal, desconto, entrega, total: subtotal - desconto + entrega };
 }

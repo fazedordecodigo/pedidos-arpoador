@@ -14,6 +14,7 @@ export function criarServidor() {
     if (req.method === 'GET' && url.pathname === '/cardapio') {
       return json(res, 200, listarCardapio(url.searchParams.get('categoria')));
     }
+    if (req.method === 'GET' && url.pathname === '/horario') return json(res, 200, { abre: '06:00', fecha: '20:00' });
     if (req.method === 'POST' && url.pathname === '/pedido/total') {
       let corpo = '';
       req.on('data', (c) => (corpo += c));

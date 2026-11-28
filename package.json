@@ -1,0 +1,15 @@
+{
+  "name": "pedidos-arpoador",
+  "version": "1.0.0",
+  "description": "API de pedidos da Padaria Arpoador (projeto fictício do workshop De Objetivos a Resultados com Devin Bots)",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "perf": "node scripts/perf-check.js",
+    "docs:check": "node scripts/docs-check.js",
+    "verify": "npm test && npm run perf && npm run docs:check"
+  }
+}
